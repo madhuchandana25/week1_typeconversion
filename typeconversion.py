@@ -1,5 +1,5 @@
 # week1_typeconversion
-print("25331A05P0 ||Type conversion outpur")
+print("25331A05P0 ||Type conversion output")
 a = 10
 b = 5.8
 c = "25"
